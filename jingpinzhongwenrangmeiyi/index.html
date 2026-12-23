@@ -1,0 +1,918 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精品中文_精品中文阅读平台_优质中文内容精选</title>
+<meta name="description" content="精品中文是专注优质中文内容精选的阅读平台，汇集深度长文、原创专栏与专题合集，持续为你提供可读、可信的精品中文阅读体验。">
+<meta name="keywords" content="精品中文,精品中文阅读,优质中文内容,中文精选文章,中文专栏,深度阅读">
+<meta name="robots" content="index,follow">
+<meta name="author" content="精品中文">
+<link rel="canonical" href="https://www.jingpinzhongwen.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="精品中文_精品中文阅读平台_优质中文内容精选">
+<meta property="og:description" content="精品中文是专注优质中文内容精选的阅读平台，汇集深度长文、原创专栏与专题合集。">
+<meta property="og:site_name" content="精品中文">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#2f5d8c;
+  --brand-deep:#1f3f61;
+  --brand-soft:#e8f0f8;
+  --accent:#c98a3c;
+  --accent-soft:#fbf1e2;
+  --ink:#1d2630;
+  --ink-2:#485666;
+  --ink-3:#7a8797;
+  --line:#dfe6ee;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,63,97,.08);
+  --shadow-hover:0 18px 42px rgba(31,63,97,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(150%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;
+  margin:0;white-space:nowrap;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4d86bd);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-deep);
+  border:1px solid #cfe0f0;border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:11.5rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:box-shadow .2s,border-color .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,140,.15);outline:none}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,#dfeaf6 0%,transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;color:var(--accent);
+  background:var(--accent-soft);padding:.3rem .8rem;border-radius:999px;font-weight:700;
+}
+h1{font-size:clamp(1.75rem,3.4vw,2.6rem);line-height:1.3;margin:1rem 0 .8rem;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 68%,rgba(201,138,60,.32) 68%)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:36rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,93,140,.26)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#cfe0f0}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats div{min-width:6rem}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:1rem;right:1rem;bottom:1rem;background:rgba(29,38,48,.78);
+  color:#fff;font-size:.85rem;padding:.7rem .9rem;border-radius:11px;backdrop-filter:blur(4px);
+}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .6rem;letter-spacing:.01em}
+h2 .tag{
+  display:inline-block;font-size:.72rem;vertical-align:middle;margin-left:.7rem;color:#fff;
+  background:var(--accent);padding:.18rem .6rem;border-radius:999px;letter-spacing:.06em;
+}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.1rem;margin:0 0 .5rem}
+
+/* feature cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#cbddec}
+.card .num{
+  width:2.2rem;height:2.2rem;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:700;margin-bottom:.8rem;font-size:.92rem;
+}
+.card p{color:var(--ink-2);margin:.2rem 0 0;font-size:.95rem}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{
+  display:none;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.6rem;text-align:center;color:var(--ink-2);font-size:.95rem;
+}
+
+/* article cards */
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.article .thumb{position:relative;overflow:hidden}
+.article .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.article:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.94);color:var(--brand-deep);
+  font-size:.75rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;
+}
+.article-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.article-body h3{font-size:1.04rem;line-height:1.5}
+.article-body h3 a{color:var(--ink)}
+.article-body h3 a:hover{color:var(--brand)}
+.meta{font-size:.8rem;color:var(--ink-3);margin-bottom:.5rem}
+.article-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 1rem;flex:1}
+.article-actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:.8rem}
+.act{
+  background:transparent;border:1px solid var(--line);border-radius:9px;padding:.36rem .7rem;
+  font-size:.83rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:#fdecec;border-color:#e5a1a1;color:#b23b3b}
+.act.saved{background:var(--accent-soft);border-color:#e0c08d;color:#8a5d18}
+.act[aria-pressed="true"]{font-weight:700}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+details[open]{border-color:#c9dcee;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;
+  align-items:center;justify-content:space-between;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1;transition:transform .2s}
+details[open] summary::after{content:"–";transform:rotate(180deg)}
+details p{color:var(--ink-2);font-size:.94rem;margin:.7rem 0 0}
+
+/* about / quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),#2f5d8c 60%,#3f79ae);
+  color:#fff;border-radius:20px;padding:2.6rem 2.2rem;display:grid;
+  grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow);
+}
+.band h2{color:#fff}
+.band p{color:#d7e5f3;margin:0}
+.band .quote{
+  background:rgba(255,255,255,.12);border-left:3px solid var(--accent);padding:1.1rem 1.2rem;
+  border-radius:0 12px 12px 0;font-size:.95rem;color:#eaf2fa;
+}
+.steps{counter-reset:step;display:grid;gap:1rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.2rem 1.1rem 3.6rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1.1rem;top:1.05rem;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.step h3{font-size:1rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* footer */
+.site-footer{
+  background:#16283b;color:#b8c8d8;padding:2.6rem 0 1.6rem;margin-top:3rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c8d8e8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8ea4b8;
+}
+
+/* toast + modal + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.75rem 1.3rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 14px 34px rgba(0,0,0,.28);z-index:120;
+  transition:transform .3s ease;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,32,45,.55);display:none;place-items:center;
+  z-index:130;padding:1.2rem;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;font-size:1.2rem}
+.modal p{color:var(--ink-2);font-size:.95rem}
+.modal .close{
+  margin-top:1.2rem;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.6rem 1.2rem;font-size:.92rem;cursor:pointer;font-family:inherit;
+}
+.modal .close:hover{background:var(--brand-deep)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:grid;
+  place-items:center;box-shadow:0 10px 26px rgba(47,93,140,.4);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;z-index:90;
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr;padding:2.2rem 1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1.2rem 1rem;margin:0;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-bottom:1px solid #f0f4f8}
+  .search-box{position:absolute;right:1.2rem;top:calc(100% + 4.4rem)}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.2rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  section{padding:2.4rem 0}
+  .hero-actions .btn{flex:1 1 100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <p class="logo"><span class="mark" aria-hidden="true">精</span>精品中文</p>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="站点主导航">
+      <a href="#features">平台特色</a>
+      <a href="#articles">精选内容</a>
+      <a href="#topic">专题方向</a>
+      <a href="#howto">阅读引导</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+    <div class="search-box">
+      <label class="skip" for="siteSearch">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索精品中文内容" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">品牌官网 · 中文阅读</span>
+      <h1 id="heroTitle">精品中文，让每一次<em>深度阅读</em>都值得</h1>
+      <p class="lead">精品中文是一个专注优质中文内容精选的阅读平台。我们以编辑遴选与写作者共创为核心，把分散在各处的好文字整理成可持续阅读的栏目与专题，帮助读者在信息嘈杂的日常里，快速找到有观点、有细节、有温度的中文内容。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#articles">浏览精选内容</a>
+        <a class="btn btn-ghost" href="#howto">了解阅读方式</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1,280+</b><span>篇精选中文长文</span></div>
+        <div><b>46</b><span>个持续更新的专栏</span></div>
+        <div><b>18万</b><span>位中文读者的选择</span></div>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="桌面上的书与笔，呈现精品中文阅读的安静氛围" loading="lazy" width="900" height="675">
+      <figcaption>精品中文坚持编辑初审与作者复核两道流程，让每篇内容都可追溯来源。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="features" aria-labelledby="featuresTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="featuresTitle">精品中文平台特色<span class="tag">为什么读</span></h2>
+      <p>我们不追求数量，而是把注意力放在文章的可读性、信息密度与表达节制上。以下四个方向，构成了精品中文的内容标准。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="num" aria-hidden="true">01</div>
+        <h3>编辑复审的精选机制</h3>
+        <p>每一篇进入精品中文的文章都要经过选题评估、事实核查与文字润色三个环节，确保标题不夸大、论据可查、引用有出处。</p>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">02</div>
+        <h3>可读性优先的排版</h3>
+        <p>行距、字距与段落长度按中文阅读习惯反复调校，长文也能在手机屏上顺畅读完，减少视觉疲劳，让精品中文的内容真正被读进去。</p>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">03</div>
+        <h3>专题化的内容组织</h3>
+        <p>把相近议题的文章编成专题，读者可顺着线索连续阅读，而不是在一次点击之后失去方向，这是精品中文区别于普通资讯聚合的关键。</p>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">04</div>
+        <h3>写作者共创计划</h3>
+        <p>开放投稿入口，鼓励中文写作者提交完整稿件，通过编辑反馈与多次修改，共同打磨一篇经得起回读的作品。</p>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">05</div>
+        <h3>克制而清晰的界面</h3>
+        <p>页面颜色以蓝灰与暖橙为主，层次分明、对比充足，阅读时不必与界面争抢注意力。</p>
+      </article>
+      <article class="card">
+        <div class="num" aria-hidden="true">06</div>
+        <h3>长期存档与可检索</h3>
+        <p>上线以来的精品中文内容均保留可访问地址，支持关键词检索与栏目筛选，方便读者回看与引用。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="articles" aria-labelledby="articlesTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="articlesTitle">精品中文精选内容<span class="tag">本期</span></h2>
+      <p>下面六篇文章来自不同专栏，覆盖城市生活、写作方法、设计与技术议题。点击标签可筛选类别，也可以使用点赞与收藏整理自己的阅读清单。</p>
+    </div>
+
+    <div class="chips" id="filterChips" role="group" aria-label="内容标签筛选">
+      <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="city" aria-pressed="false">城市观察</button>
+      <button class="chip" data-filter="writing" aria-pressed="false">写作方法</button>
+      <button class="chip" data-filter="design" aria-pressed="false">设计美学</button>
+      <button class="chip" data-filter="tech" aria-pressed="false">技术人文</button>
+    </div>
+
+    <div class="grid grid-3" id="articleGrid">
+      <article class="article" data-cat="city">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="城市街道与行人的日常景象，对应精品中文城市观察栏目" loading="lazy" width="800" height="500">
+          <span class="badge">城市观察</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年11月 · 约 4200 字</p>
+          <h3><a href="#articles">一座城市的耐心：从旧街改造看公共空间的取舍</a></h3>
+          <p>当改造从"翻新"走向"保留"，城市才开始显露自己的性格。本文走访三处街区更新现场，记录居民与设计者之间的对话。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">128</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="writing">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="纸与钢笔的书写场景，展示精品中文写作方法栏目" loading="lazy" width="800" height="500">
+          <span class="badge">写作方法</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年11月 · 约 3600 字</p>
+          <h3><a href="#articles">删掉三分之一之后：中文长文的节奏训练</a></h3>
+          <p>好文章往往不是写出来的，而是删出来的。介绍三种可操作的删改练习，帮助写作者把冗余表达压缩成清晰的判断。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">216</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="design">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=70" alt="色彩样卡与版式设计稿，呈现精品中文设计美学内容" loading="lazy" width="800" height="500">
+          <span class="badge">设计美学</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年10月 · 约 3900 字</p>
+          <h3><a href="#articles">留白的重量：中文网页排版的呼吸感从哪里来</a></h3>
+          <p>留白不是空缺，而是一种阅读邀请。本文拆解行高、栏宽与间距的关系，说明为什么"少一点"常常意味着"好一点"。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">174</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="tech">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板与芯片特写，用于精品中文技术人文栏目" loading="lazy" width="800" height="500">
+          <span class="badge">技术人文</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年10月 · 约 4500 字</p>
+          <h3><a href="#articles">工具会改变思考方式吗：重新讨论效率与专注</a></h3>
+          <p>从纸笔到协作文档，工具改变了我们组织想法的方式。文章尝试把技术议题放回日常生活的语境中，讨论它的代价与可能。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">93</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="city">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=70" alt="黄昏时分的城市高楼轮廓，精品中文城市观察主题配图" loading="lazy" width="800" height="500">
+          <span class="badge">城市观察</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年9月 · 约 3400 字</p>
+          <h3><a href="#articles">清晨六点的通勤人：地铁车厢里的十分钟阅读</a></h3>
+          <p>通勤时间是许多读者唯一的整块阅读时段。追踪六位读者的早高峰，看看碎片时间如何被重新组织为稳定的阅读习惯。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">141</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-cat="writing">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜间山峦与星空，象征写作中的思考与沉淀" loading="lazy" width="800" height="500">
+          <span class="badge">写作方法</span>
+        </div>
+        <div class="article-body">
+          <p class="meta">2026年9月 · 约 3100 字</p>
+          <h3><a href="#articles">开头的五百字：如何让读者愿意继续读下去</a></h3>
+          <p>开头决定了读者是否留下。文章归纳三种有效的开场策略，并给出改写的对照示例。</p>
+          <div class="article-actions">
+            <button class="act js-like" aria-pressed="false">♥ <span class="count">188</span></button>
+            <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+            <button class="act js-copy">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">当前标签下暂无匹配内容，请切换到"全部"查看精选文章。</p>
+  </div>
+</section>
+
+<section id="topic" aria-labelledby="topicTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="topicTitle">精品中文专题方向<span class="tag">持续更新</span></h2>
+      <p>精品中文以专题方式组织内容，每条线索都可延伸为十余篇的连续阅读。以下专题在 2026 年持续更新，欢迎按兴趣进入。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>城市与日常</h3>
+        <p>关注街道、社区、公共空间与普通人的生活方式。我们相信，一座城市的品质藏在细节里：一处可供停留的座椅、一条可步行的路径、一段不被打断的阅读时间。</p>
+      </article>
+      <article class="card">
+        <h3>中文写作的手艺</h3>
+        <p>讨论结构、节奏、词语选择与事实核查。拒绝空洞的表达技巧，用具体案例说明如何把想法写清楚，让精品中文的写作标准可被学习、可被实践。</p>
+      </article>
+      <article class="card">
+        <h3>设计美学导读</h3>
+        <p>从字体、版式到色彩，解释设计背后的判断依据。内容面向非专业读者，力求用清楚的中文讲明白"为什么这样更好看"。</p>
+      </article>
+      <article class="card">
+        <h3>技术与人的关系</h3>
+        <p>不做产品测评，而是观察技术如何重塑工作、学习与休息。文章保持克制立场，尽量呈现不同角度的证据与分歧。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="bandTitle">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2 id="bandTitle">精品中文的内容承诺</h2>
+        <p>我们承诺：来源清晰、观点明确、表达节制。每篇文章都标注作者与编辑，出现争议时公开修订记录；任何形式的商业合作都会在页面中明确标注。对读者而言，这意味着读到精品中文时，可以放心地把注意力交给内容本身。</p>
+      </div>
+      <blockquote class="quote">
+        "好的中文内容不必喧哗。它只需要准确、诚实，并且在读者愿意停下来的时候，恰好在那里。"<br>
+        <span style="color:#9fc0de;font-size:.85rem">—— 精品中文编辑部</span>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="howto" aria-labelledby="howtoTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="howtoTitle">如何在精品中文开始阅读<span class="tag">三步</span></h2>
+      <p>不设门槛，不需要注册即可阅读全部公开内容。如果你希望整理自己的清单，可以按以下步骤使用精品中文的常用功能。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>按标签找到兴趣方向</h3>
+        <p>在精选内容区上方点击标签，即可过滤城市观察、写作方法、设计美学与技术人文四个方向的文章，快速定位今天想读的内容。</p>
+      </div>
+      <div class="step">
+        <h3>用收藏整理待读清单</h3>
+        <p>遇到想细读的文章，点击卡片下方的"收藏"按钮，状态会即时切换为已收藏，方便稍后回看；阅读过程中也欢迎留下你的判断。</p>
+      </div>
+      <div class="step">
+        <h3>把好内容分享给同行的人</h3>
+        <p>点击"复制链接"可将当前内容地址复制到剪贴板，页面会给出提示；需要转载或引用请遵守页面底部的版权说明。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="faqTitle">精品中文常见问题<span class="tag">FAQ</span></h2>
+      <p>关于内容标准、投稿流程与版权使用的常见疑问，在这里集中说明。点击问题即可展开答案。</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>精品中文的选稿标准是什么？</summary>
+        <p>我们优先考虑三点：选题是否与读者的真实关切相关，材料是否可核查，表达是否节制清晰。篇幅本身不是标准，短小但完整的中文内容同样可以被收录。</p>
+      </details>
+      <details>
+        <summary>我可以向精品中文投稿吗？</summary>
+        <p>可以。我们长期开放投稿入口，接受完整的原创稿件。请在投稿中附上作者简介、联系方式与内容概要，编辑会在收到后给出阅读意见与修改建议。</p>
+      </details>
+      <details>
+        <summary>文章是否可以转载或引用？</summary>
+        <p>欢迎以链接形式分享。如需全文转载、节选收录或用于商业用途，请先取得书面许可，并保留作者署名与原文链接。引用时请确保不改变原意。</p>
+      </details>
+      <details>
+        <summary>页面上的点赞与收藏会保留多久？</summary>
+        <p>点赞与收藏状态保存在浏览器本地，用于本次浏览期间的阅读整理。清除浏览器数据后状态会重置，你也可以随时取消已收藏的内容。</p>
+      </details>
+      <details>
+        <summary>发现内容有事实错误怎么办？</summary>
+        <p>请通过页面底部的联系方式告知具体段落与依据，编辑会核对并在必要时发布修订说明。详尽的线索有助于我们更快完成核查。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="contactTitle">联系精品中文与投稿入口<span class="tag">开放中</span></h2>
+      <p>无论你是读者、写作者还是合作方，都可以通过下面的方式与我们取得联系。我们更愿意收到具体的意见，而不是笼统的赞美。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>读者来信</h3>
+        <p>邮箱：reader@jingpinzhongwen.example<br>反馈内容错误、提出选题建议，或分享你的阅读体验。</p>
+      </article>
+      <article class="card">
+        <h3>写作者投稿</h3>
+        <p>邮箱：write@jingpinzhongwen.example<br>附完整稿件、作者简介与联系方式，编辑会逐篇回复。</p>
+      </article>
+      <article class="card">
+        <h3>内容合作</h3>
+        <p>邮箱：partner@jingpinzhongwen.example<br>专题策划、专栏共建与内容授权，请在邮件中说明需求与时间安排。</p>
+      </article>
+    </div>
+    <div style="margin-top:1.4rem;display:flex;gap:.8rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="openModal">打开投稿说明</button>
+      <button class="btn btn-ghost" id="copySiteLink">复制本站链接</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>精品中文</h3>
+        <p style="font-size:.9rem;margin:0;color:#a8bdd0">专注优质中文内容精选的阅读平台，以编辑复审与写作者共创为方法，持续提供可读、可信的精品中文内容。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#articles">精选内容</a></li>
+          <li><a href="#topic">专题方向</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#articles">城市观察</a></li>
+          <li><a href="#articles">写作方法</a></li>
+          <li><a href="#articles">设计美学</a></li>
+          <li><a href="#articles">技术人文</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#howto">阅读引导</a></li>
+          <li>版权与引用说明</li>
+          <li>内容修订记录</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 精品中文 · 保留所有权利</span>
+      <span>本站内容经编辑复审发布，更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">精品中文投稿说明</h3>
+    <p>欢迎向精品中文提交原创中文内容。请注意以下几点：</p>
+    <p>1. 稿件需为本人原创，未在其他平台首发，字数建议在 2500 字以上。<br>
+    2. 请在邮件中提供作者简介、联系方式与不超过 200 字的内容概要。<br>
+    3. 编辑会在收到稿件后给出阅读意见，可能需要一到两轮修改。<br>
+    4. 稿件通过后将与作者确认署名方式与发布安排。</p>
+    <p>投稿邮箱：write@jingpinzhongwen.example</p>
+    <button class="close" id="closeModal">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"精品中文",
+  "url":"https://www.jingpinzhongwen.example/",
+  "description":"精品中文是专注优质中文内容精选的阅读平台，汇集深度长文、原创专栏与专题合集。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"精品中文",
+    "url":"https://www.jingpinzhongwen.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jingpinzhongwen.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('#filterChips .chip');
+  var cards = document.querySelectorAll('#articleGrid .article');
+  var emptyNote = document.getElementById('emptyNote');
+  function applyFilter(cat){
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (cat === 'all') || (card.dataset.cat === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  /* ---------- 站内搜索过滤 ---------- */
+  var siteSearch = document.getElementById('siteSearch');
+  siteSearch.addEventListener('input', function(){
+    var q = siteSearch.value.trim().toLowerCase();
+    if(q === ''){
+      applyFilter(document.querySelector('#filterChips .chip.active').dataset.filter);
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        countEl.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+      }else{
+        countEl.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+      }
+    });
+  });
+
+  /* ---------- 收藏状态切换 ---------- */
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.innerHTML = '☆ 收藏';
+        showToast('已从待读清单移除');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.innerHTML = '★ 已收藏';
+        showToast('已加入待读清单');
+      }
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }, function(){
+        fallbackCopy(text, okMsg);
+      });
+    }else{
+      fallbackCopy(text, okMsg);
+    }
+  }
+  function fallbackCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast(okMsg); }
+    catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.article').querySelector('h3 a').textContent.trim();
+      var url = window.location.href.split('#')[0] + '#articles';
+      copyText(url + ' · ' + title, '本文链接已复制');
+    });
+  });
+  var copySiteLink = document.getElementById('copySiteLink');
+  copySiteLink.addEventListener('click', function(){
+    copyText(window.location.href, '站点链接已复制，欢迎分享');
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var modalBackdrop = document.getElementById('modalBackdrop');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  openModal.addEventListener('click', function(){
+    modalBackdrop.classList.add('open');
+    closeModal.focus();
+  });
+  closeModal.addEventListener('click', function(){
+    modalBackdrop.classList.remove('open');
+  });
+  modalBackdrop.addEventListener('click', function(e){
+    if(e.target === modalBackdrop){ modalBackdrop.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBackdrop.classList.contains('open')){
+      modalBackdrop.classList.remove('open');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮当前区块 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a, i){
+            var active = sections[i] === entry.target;
+            if(active){ a.setAttribute('aria-current','true'); }
+            else{ a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(sec){ if(sec) io.observe(sec); });
+  }
+})();
+</script>
+</body>
+</html>
